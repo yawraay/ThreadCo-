@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap');
+
+
 *{
     margin: 0;
     padding: 0;
@@ -42,7 +45,7 @@
 }
 
 
-/* h1, h2, h3, h4, h5, h6 {
+h1, h2, h3, h4, h5, h6 {
  font-family: var(--font-display);
  font-weight: 700;
  line-height: 1.1;
@@ -60,6 +63,20 @@ p  { font-size: 1rem; line-height: 1.7; color: var(--color-text-muted); }
 
 small { font-size: 0.8rem; color: var(--color-text-muted); }
 strong { color: var(--white); font-weight: 600; }
-em { color: var(--color-text-body); } */
+em { color: var(--color-text-body); }
 
 
+body{
+    background-color: var(--color-bg-base);
+}
+
+header{
+    position: fixed;
+    background-color: rgba(0,0,0,0.5);
+    display: flex;
+    left: 60px;
+    right: 60px;
+    border: 1px solid wheat;
+    justify-content: space-between;
+    align-items: center;
+}
